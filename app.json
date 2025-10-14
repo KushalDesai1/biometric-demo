@@ -2,6 +2,22 @@
   "expo": {
     "name": "Biometric",
     "slug": "Biometric",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "989201bf-ce26-412c-8e4d-635c0f1db525"
+      }
+    },
+    "plugins": [
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow $(PRODUCT_NAME) to use Face ID for authentication"
+        }
+      ]
+    ],
+    "ios": {
+      "appleTeamId": "47X9MMJPFT"
+    }
   }
 }
